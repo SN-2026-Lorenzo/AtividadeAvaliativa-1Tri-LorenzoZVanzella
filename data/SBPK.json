@@ -1,17 +1,62 @@
 {
-  "updated_at": "2026-12-03T14:40:13.618251+00:00",
+  "updated_at": "2026-12-04T20:27:08.933074+00:00",
   "airport_icao": "SBPK",
   "airport_name": "SBPK",
   "source": "AviationStack",
   "arrivals": [
+    {
+      "callsign": "JJ4744",
+      "airline": "LATAM Airlines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-04T17:35:00+00:00",
+      "time_iso": "2026-12-04T17:28:00+00:00",
+      "status": "em voo"
+    },
+    {
+      "callsign": "QR5252",
+      "airline": "Qatar Airways",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-04T17:35:00+00:00",
+      "time_iso": "2026-12-04T17:28:00+00:00",
+      "status": "em voo"
+    },
+    {
+      "callsign": "QR5204",
+      "airline": "Qatar Airways",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-04T17:35:00+00:00",
+      "time_iso": "2026-12-04T17:28:00+00:00",
+      "status": "em voo"
+    },
+    {
+      "callsign": "LA4744",
+      "airline": "LATAM Airlines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-04T17:35:00+00:00",
+      "time_iso": "2026-12-04T17:35:00+00:00",
+      "status": "em voo"
+    },
+    {
+      "callsign": "AD2832",
+      "airline": "Azul",
+      "airport": "SBKP",
+      "airport_name": "Campinas / Viracopos",
+      "scheduled": "2026-12-04T16:05:00+00:00",
+      "time_iso": "2026-12-04T16:11:00+00:00",
+      "status": "em voo"
+    },
     {
       "callsign": "G32134",
       "airline": "GOL",
       "airport": "SBSP",
       "airport_name": "Sao Paulo / Congonhas",
       "scheduled": "2026-12-03T15:30:00+00:00",
-      "time_iso": "2026-12-03T15:30:00+00:00",
-      "status": "programado"
+      "time_iso": "2026-12-03T15:35:00+00:00",
+      "status": "pousado"
     },
     {
       "callsign": "AD2946",
@@ -19,37 +64,37 @@
       "airport": "SBPA",
       "airport_name": "Porto Alegre",
       "scheduled": "2026-12-03T11:30:00+00:00",
-      "time_iso": "2026-12-03T11:35:00+00:00",
-      "status": "em voo"
-    },
-    {
-      "callsign": "JJ4744",
-      "airline": "LATAM Airlines",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-02T17:35:00+00:00",
-      "time_iso": "2026-12-02T17:30:00+00:00",
-      "status": "pousado"
-    },
-    {
-      "callsign": "LA4744",
-      "airline": "LATAM Airlines",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-02T17:35:00+00:00",
-      "time_iso": "2026-12-02T17:35:00+00:00",
+      "time_iso": "2026-12-03T11:25:00+00:00",
       "status": "pousado"
     }
   ],
   "departures": [
+    {
+      "callsign": "LA4745",
+      "airline": "LATAM Airlines",
+      "airport": "SBGR",
+      "airport_name": "Sao Paulo / Guarulhos",
+      "scheduled": "2026-12-04T18:15:00+00:00",
+      "time_iso": "2026-12-04T18:15:00+00:00",
+      "status": "programado"
+    },
+    {
+      "callsign": "AD2833",
+      "airline": "Azul",
+      "airport": "SBKP",
+      "airport_name": "Campinas / Viracopos",
+      "scheduled": "2026-12-04T16:45:00+00:00",
+      "time_iso": "2026-12-04T16:45:00+00:00",
+      "status": "programado"
+    },
     {
       "callsign": "G32135",
       "airline": "GOL",
       "airport": "SBSP",
       "airport_name": "Sao Paulo / Congonhas",
       "scheduled": "2026-12-03T16:10:00+00:00",
-      "time_iso": "2026-12-03T16:10:00+00:00",
-      "status": "programado"
+      "time_iso": "2026-12-03T16:23:00+00:00",
+      "status": "pousado"
     },
     {
       "callsign": "AD2953",
@@ -57,26 +102,8 @@
       "airport": "SBPA",
       "airport_name": "Porto Alegre",
       "scheduled": "2026-12-03T12:05:00+00:00",
-      "time_iso": "2026-12-03T12:05:00+00:00",
-      "status": "programado"
-    },
-    {
-      "callsign": "JJ4745",
-      "airline": "LATAM Airlines",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-02T18:15:00+00:00",
-      "time_iso": "2026-12-02T18:23:00+00:00",
+      "time_iso": "2026-12-03T12:06:00+00:00",
       "status": "pousado"
-    },
-    {
-      "callsign": "LA4745",
-      "airline": "LATAM Airlines",
-      "airport": "SBGR",
-      "airport_name": "Sao Paulo / Guarulhos",
-      "scheduled": "2026-12-02T18:15:00+00:00",
-      "time_iso": "2026-12-02T18:15:00+00:00",
-      "status": "em voo"
     }
   ]
 }
